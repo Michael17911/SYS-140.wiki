@@ -1,4 +1,4 @@
-### Computer Systems & Virtualization
+# Computer Systems & Virtualization
 ## The Extraction Layer
 The hardware abstraction layer sits between the physical hardware and the operating system kernel. It's the interface that allows the OS to communicate with and control the hardware.
 
