@@ -23,14 +23,14 @@ The POST checks hardware-RAM, hard drive, processor, keyboard, etc.-and then the
 The critical step is locating the Master Boot Record (MBR)-a 512-byte executable program on the hard drive that tells the system where to find the operating system. The MBR is executable, which means if you can modify it, you can execute arbitrary code.
 
 ## Boot Sector Viruses
-# This is a significant security concern. Boot sector viruses work by injecting themselves into the Master Boot Record. When the system boots, the MBR # # executes-and anything running at this level operates in kernel mode (also called privileged mode). These terms are synonymous; it represents the # highest privilege level on the system. Code running in kernel mode has unrestricted access to all hardware and system resources.
+This is a significant security concern. Boot sector viruses work by injecting themselves into the Master Boot Record. When the system boots, the MBR executes-and anything running at this level operates in kernel mode (also called privileged mode). These terms are synonymous; it represents the highest privilege level on the system. Code running in kernel mode has unrestricted access to all hardware and system resources.
 
 ## Critical System Processes
-# As the boot process continues, the system loads the Boot Manager (bootmgr.exe). Start documenting these file names-you'll need to learn which processes # are normal and which are not. This is foundational to incident response, forensics, and malware analysis.
+As the boot process continues, the system loads the Boot Manager (bootmgr.exe). Start documenting these file names-you'll need to learn which processes are normal and which are not. This is foundational to incident response, forensics, and malware analysis.
 
-# Threat actors exploit this knowledge by using the same commands you use every day. cmd.exe is a well-known tool used by attackers, but it exists in one # location only: C:\Windows\System32. If you see the command prompt running from any other directory, that's a red flag.
+Threat actors exploit this knowledge by using the same commands you use every day. cmd.exe is a well-known tool used by attackers, but it exists in one location only: C:\Windows\System32. If you see the command prompt running from any other directory, that's a red flag.
 
-# Other critical processes include:
+Other critical processes include:
 
 ntoskrnl.exe - The Windows kernel. When we refer to Windows, Linux, or macOS, we're ultimately talking about the kernel-it's the core of the operating system, responsible for communicating with the processor and managing all system activity.
 smss.exe - The Session Manager Subsystem. It manages user sessions and is essential to the boot process.
