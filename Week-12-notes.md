@@ -9,3 +9,12 @@
 ## Always try to download programs from the original developers website.
 ## Check the hash from the original developers site.
 # Colbalt Strike
+# RAT - Remote Access Trojan
+# Metasploit - Ruby c2 framework
+## LHOST => c2
+
+
+
+
+## RHOST => Remote host
+## RPORT => Remote Port to attack on
